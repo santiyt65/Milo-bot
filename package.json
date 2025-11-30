@@ -1,0 +1,36 @@
+{
+  "name": "milo-bot",
+  "version": "2.0.0",
+  "description": "Bot de WhatsApp multiplataforma con soporte para Baileys, Twilio y Meta Business API",
+  "main": "src/start-baileys.js",
+  "scripts": {
+    "start": "node src/start-baileys.js",
+    "baileys": "node src/start-baileys.js",
+    "twilio": "node src/start-twilio.js",
+    "business-api": "node src/start-business-api.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "twilio",
+    "meta",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.4.0",
+    "express": "^4.18.2",
+    "qrcode-terminal": "^0.12.0",
+    "twilio": "^3.88.0",
+    "axios": "^1.6.0"
+  },
+  "optionalDependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}

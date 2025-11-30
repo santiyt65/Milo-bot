@@ -1,0 +1,5 @@
+{
+  "token": "TU_TOKEN_AQUI",
+  "prefix": "!",
+  "notes": "Copia este archivo a config/config.json y rellena el token. También puedes usar la variable de entorno BOT_TOKEN."
+}
